@@ -1,4 +1,4 @@
-## Hi there 👋
+## Ketaki Sagar 👋
 
 # 💫 About Me:
 I am a tech enthusiast currently pursuing my studies at Pune University, where I’ve developed a deep passion for the intersection of logic and aesthetics. While my core strength lies in writing clean, efficient code, I believe that a product is only as good as its user experience.<br><br>My unique edge is my "hybrid" approach: I have the technical foundation to build robust applications and the design sensibility (UX/UI) to make them user-friendly and visually engaging. I enjoy solving complex problems and turning them into seamless digital experiences.
